@@ -1,0 +1,8 @@
+.gradle/
+build/
+.idea/
+*.iml
+.kotlin/
+models/*.onnx
+data/
+out/
